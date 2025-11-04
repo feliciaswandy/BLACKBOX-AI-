@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Your Account</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body, html {
+      height: 100%;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .modal-content-custom {
+      width: 350px;
+      padding: 2rem 1.5rem 2.5rem 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgb(0 0 0 / 0.1);
+      position: relative;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-size: 1rem;
+      color: #888;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    h5 {
+      font-weight: 700;
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+
+    p.description {
+      font-weight: 400;
+      font-size: 1rem;
+      color: #757575;
+      margin-bottom: 1.8rem;
+      text-align: center;
+    }
+
+    .btn-google, .btn-email {
+      width: 100%;
+      border-radius: 9999px;
+      font-weight: 500;
+      font-size: 1rem;
+      padding: 0.5rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .btn-google {
+      border: 1.3px solid #ddd;
+      background: #fff;
+      color: #000;
+      margin-bottom: 0.9rem;
+    }
+
+    .btn-google img {
+      width: 20px;
+      height: 20px;
+    }
+
+    .btn-email {
+      border: 1.3px solid #ddd;
+      background: #fff;
+      color: #000;
+    }
+
+    .btn-email i {
+      font-size: 18px;
+    }
+
+    .text-footer {
+      margin-top: 1.8rem;
+      font-size: 0.9rem;
+      color: #aaa;
+      text-align: center;
+    }
+
+    .text-footer a {
+      color: #666;
+      text-decoration: underline;
+      font-weight: 500;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="modal-content-custom">
+    <button class="close-btn" aria-label="Close modal">&times;</button>
+    <h5>Create your account</h5>
+    <p class="description">You'll get smarter responses and can upload files, images, and more.</p>
+
+    <!-- Tombol Google dengan logo -->
+    <button type="button" class="btn btn-google">
+      <img
+        src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+        alt="Google Logo"
+      />
+      Continue with Google
+    </button>
+
+    <!-- Tombol Email -->
+    <button type="button" class="btn btn-email">
+      <i class="bi bi-envelope"></i>
+      Email and password
+    </button>
+
+    <div class="text-footer">
+      Already have an account? <a href="#">Log in</a>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
